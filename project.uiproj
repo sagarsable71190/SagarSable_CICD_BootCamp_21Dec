@@ -1,0 +1,6 @@
+{
+  "Name": "CICD_BootCamp_POC",
+  "ProjectType": "Process",
+  "Description": "CICD_BootCamp_POC",
+  "MainFile": "Main.xaml"
+}
